@@ -15,6 +15,8 @@ report.
 > invented (IDs start with `SYN-`). The policies are written for testing and are **not** real
 > payer or Medicare text. **No real-model results are published.**
 
+[Replay the appeal letter checks](https://ravinelango.com/writing/ai-prior-authorization-appeal-letter-evaluation/) on the 61 synthetic cases in the two example files. Move one unsupported sentence from a bullet to plain text to see what the chart rule misses.
+
 ## Use case
 A provider's revenue-cycle team uses an LLM to draft appeal letters after a payer denies a
 prior-authorization request. A wrong letter costs time at best and, at worst, misstates the
@@ -249,7 +251,7 @@ signature. See `src/prior_auth_eval/checks.py` for the contract.
 - **Not medical or legal advice.** Nothing here determines coverage or appeal strategy.
 
 ## Status
-**Early, v0.1.** Schema, 55 synthetic cases (25 generated, 30 hand-written), six checkers, mock / files / OpenAI-compatible
+**Early, v0.1.** Schema, 61 synthetic cases (25 generated, 36 hand-written), six checkers, mock / files / OpenAI-compatible
 drafters, report, CLI and tests (all passing). **No published real-model results.**
 
 ## Roadmap
